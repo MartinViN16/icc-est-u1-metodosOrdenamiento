@@ -12,11 +12,11 @@ public class App {
         bubbleSort.printArreglo(numeros);
         bubbleSort.sortAscendente(numeros);
 
-        // bubbleSort.printArreglo(numeros);
-        // bubbleSort.sort(numeros, true)
-        // bubbleSort.printArreglo(numeros);
-        // bubbleSort.sort(numeros, false);
-        // bubbleSort.printArreglo(numeros);
+        bubbleSort.printArreglo(numeros);
+        bubbleSort.sort(numeros, true);
+        bubbleSort.printArreglo(numeros);
+        bubbleSort.sort(numeros, false);
+        bubbleSort.printArreglo(numeros);
     }
 
 }
